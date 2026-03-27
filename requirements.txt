@@ -1,0 +1,4 @@
+typer
+pytest
+pytest-cov
+bandit
